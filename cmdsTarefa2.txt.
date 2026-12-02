@@ -1,0 +1,15 @@
+    1  ls -la
+    2  rm asfknsasasfas
+    3  git status
+    4  printf "Nome Completo\n123456\n" > identificacao.txt
+    5  cat identificacao.txt
+    6  git add identificacao.txt
+    7  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    8  git push
+    9  mkdir js css
+   10  cd js
+   11  echo "//ficheiro de script" > script.js
+   12  touch ../css/style.css
+   13  cd ..
+   14  pwd
+   15  history > cmdsTarefa2.txt
